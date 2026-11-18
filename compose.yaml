@@ -14,9 +14,9 @@ services:
       - "./gateway.conf:/etc/nginx/conf.d/default.conf:ro"
 
   client-a:
-    image: nginx:stable-alpine
+    image: python:3-alpine
     command: ["tail", "-f", "/dev/null"]
 
   client-b:
-    image: nginx:stable-alpine
+    image: python:3-alpine
     command: ["tail", "-f", "/dev/null"]

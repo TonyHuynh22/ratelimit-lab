@@ -26,3 +26,8 @@
 - Started the web server, proxy, and both clients with Docker Compose.
 - Direct requests used separate IPs and both returned HTTP 200.
 - Proxied requests shared one IP. The first returned 200 and the second returned 429.
+
+## 2026-11-18 — First labeled Python pilot
+
+- Saved four requests to pilot-01.csv with trial ID, client, setup, status, and elapsed time.
+- At one request per minute per IP, direct clients succeeded 2/2 times and proxy-shared clients succeeded 1/2 times.
