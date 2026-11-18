@@ -50,3 +50,10 @@
 - Used the shared proxy with a limit of 30 requests per minute per IP.
 - Paused three seconds between client commands. Both returned HTTP 200.
 - Saved the two responses in pilot-strict-normal-01.csv.
+
+## 2026-11-18 — First matched trial
+
+- Used the strict limit of 30 requests per minute per IP.
+- Used a one-second pause between client commands in both setups.
+- Direct clients received HTTP 200 and 200. Shared-IP clients received HTTP 200 and 429.
+- Saved all four responses in pilot-strict-matched-01.csv.

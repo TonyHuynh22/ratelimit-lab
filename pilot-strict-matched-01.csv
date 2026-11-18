@@ -1,0 +1,5 @@
+trial,client,setup,status,seconds
+strict-matched-01,A,direct,200,0.008940
+strict-matched-01,B,direct,200,0.008465
+strict-matched-01,A,shared,200,0.008456
+strict-matched-01,B,shared,429,0.009046
