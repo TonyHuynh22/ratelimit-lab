@@ -1,0 +1,3 @@
+trial,client,setup,status,seconds
+strict-normal-01,A,shared,200,0.008637
+strict-normal-01,B,shared,200,0.008594

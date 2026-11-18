@@ -44,3 +44,9 @@
 - At 30 requests per minute per IP, the responses were HTTP 200 and 429.
 - At 120 requests per minute per IP, both responses were HTTP 200.
 - Saved both configurations and their CSV results. The permissive setting was active at the end.
+
+## 2026-11-18 — Strict limit with normal spacing
+
+- Used the shared proxy with a limit of 30 requests per minute per IP.
+- Paused three seconds between client commands. Both returned HTTP 200.
+- Saved the two responses in pilot-strict-normal-01.csv.
