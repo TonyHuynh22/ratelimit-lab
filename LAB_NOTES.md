@@ -37,3 +37,10 @@
 - Ran the same four requests with rate limiting off.
 - Both direct clients and both clients using the proxy returned HTTP 200.
 - Saved the results in pilot-baseline-01.csv and the configuration in web-baseline.conf.
+
+## 2026-11-18 — Timed rate limit calibration
+
+- Sent two requests through the shared proxy with a one-second pause between client commands.
+- At 30 requests per minute per IP, the responses were HTTP 200 and 429.
+- At 120 requests per minute per IP, both responses were HTTP 200.
+- Saved both configurations and their CSV results. The permissive setting was active at the end.
