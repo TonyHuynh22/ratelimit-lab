@@ -55,6 +55,11 @@ Use `10` for the full run. Each run creates a new results directory.
 ## k6 baseline and capacity simulation
 
 - `run_k6_baseline.py` verifies five live requests against the app log.
+- `replay_mixed_window.py` replays ten measured surge schedules with
+  synthetic attacker events. `mixed-traffic-window.csv` contains the
+  simulated admission results.
+- `live-summary.csv` summarizes success, errors, and successful-request
+  p95 latency for the 12 live conditions.
 - `replay_capacity.py` models queueing with synthetic mixed traffic.
 - `mixed-capacity-results.csv` records simulated outcomes under
   three assumed service times.

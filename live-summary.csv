@@ -1,0 +1,13 @@
+workload,limiter,path,requests,successes,success_pct,http_429,timeouts,other_errors,p95_success_ms
+steady,off,direct,200,200,100.0,0,0,0,12.102
+steady,off,shared,200,200,100.0,0,0,0,12.160
+steady,strict,direct,200,200,100.0,0,0,0,12.052
+steady,strict,shared,200,70,35.0,130,0,0,12.199
+steady,permissive,direct,200,200,100.0,0,0,0,12.251
+steady,permissive,shared,200,200,100.0,0,0,0,12.291
+surge,off,direct,200,200,100.0,0,0,0,11.738
+surge,off,shared,200,200,100.0,0,0,0,11.900
+surge,strict,direct,200,200,100.0,0,0,0,11.725
+surge,strict,shared,200,50,25.0,150,0,0,12.107
+surge,permissive,direct,200,200,100.0,0,0,0,11.951
+surge,permissive,shared,200,50,25.0,150,0,0,12.474
