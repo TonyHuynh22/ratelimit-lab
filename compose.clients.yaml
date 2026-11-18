@@ -1,0 +1,39 @@
+x-direct-client: &direct-client
+  image: python:3-alpine
+  command: ["tail", "-f", "/dev/null"]
+
+x-shared-client: &shared-client
+  image: python:3-alpine
+  cap_add: [NET_ADMIN]
+  depends_on: [nat-gateway]
+  command:
+    - sh
+    - -ec
+    - |
+      ip route replace 10.73.10.10/32 via 10.73.20.254
+      exec tail -f /dev/null
+
+services:
+  direct-c:
+    <<: *direct-client
+    networks:
+      server-side:
+        ipv4_address: 10.73.10.23
+
+  direct-d:
+    <<: *direct-client
+    networks:
+      server-side:
+        ipv4_address: 10.73.10.24
+
+  shared-c:
+    <<: *shared-client
+    networks:
+      client-side:
+        ipv4_address: 10.73.20.23
+
+  shared-d:
+    <<: *shared-client
+    networks:
+      client-side:
+        ipv4_address: 10.73.20.24

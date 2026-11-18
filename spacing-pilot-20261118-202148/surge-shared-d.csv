@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+spacing-pilot-20261118-202148-surge-shared-d-1,shared-d,1795033369.196479,1795033369.196596,0.117,11.192,200,success
+spacing-pilot-20261118-202148-surge-shared-d-2,shared-d,1795033372.196479,1795033372.196604,0.125,3.914,200,success
+spacing-pilot-20261118-202148-surge-shared-d-3,shared-d,1795033375.196479,1795033375.196584,0.105,4.337,200,success
+spacing-pilot-20261118-202148-surge-shared-d-4,shared-d,1795033378.196479,1795033378.196582,0.103,3.697,200,success
+spacing-pilot-20261118-202148-surge-shared-d-5,shared-d,1795033381.196479,1795033381.196580,0.101,3.672,200,success

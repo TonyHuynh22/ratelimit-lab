@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t10-surge-permissive-shared-b-1,shared-b,1795036241.045788,1795036241.045938,0.150,8.589,429,rate_limited
+live-20261118-203607-t10-surge-permissive-shared-b-2,shared-b,1795036244.045788,1795036244.045905,0.117,0.746,429,rate_limited
+live-20261118-203607-t10-surge-permissive-shared-b-3,shared-b,1795036247.045788,1795036247.045916,0.128,0.922,429,rate_limited
+live-20261118-203607-t10-surge-permissive-shared-b-4,shared-b,1795036250.045788,1795036250.045921,0.133,0.683,429,rate_limited
+live-20261118-203607-t10-surge-permissive-shared-b-5,shared-b,1795036253.045788,1795036253.045904,0.116,0.727,429,rate_limited

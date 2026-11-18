@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t01-surge-permissive-direct-c-1,direct-c,1795034358.285719,1795034358.285853,0.135,12.088,200,success
+live-20261118-203607-t01-surge-permissive-direct-c-2,direct-c,1795034361.285719,1795034361.285831,0.113,4.490,200,success
+live-20261118-203607-t01-surge-permissive-direct-c-3,direct-c,1795034364.285719,1795034364.285867,0.148,4.319,200,success
+live-20261118-203607-t01-surge-permissive-direct-c-4,direct-c,1795034367.285719,1795034367.285849,0.130,4.138,200,success
+live-20261118-203607-t01-surge-permissive-direct-c-5,direct-c,1795034370.285719,1795034370.285839,0.121,4.433,200,success

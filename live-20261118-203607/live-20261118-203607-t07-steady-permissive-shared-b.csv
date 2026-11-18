@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t07-steady-permissive-shared-b-1,shared-b,1795035585.389636,1795035585.389845,0.208,12.436,200,success
+live-20261118-203607-t07-steady-permissive-shared-b-2,shared-b,1795035588.389636,1795035588.389771,0.135,4.555,200,success
+live-20261118-203607-t07-steady-permissive-shared-b-3,shared-b,1795035591.389636,1795035591.389775,0.138,4.228,200,success
+live-20261118-203607-t07-steady-permissive-shared-b-4,shared-b,1795035594.389636,1795035594.389777,0.140,4.490,200,success
+live-20261118-203607-t07-steady-permissive-shared-b-5,shared-b,1795035597.389636,1795035597.389777,0.141,4.117,200,success

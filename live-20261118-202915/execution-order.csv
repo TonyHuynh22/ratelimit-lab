@@ -1,0 +1,13 @@
+trial,workload,setting,group,clients
+1,steady,off,shared,bcda
+1,steady,off,direct,bcda
+1,steady,strict,direct,abdc
+1,steady,strict,shared,abdc
+1,surge,strict,shared,dbac
+1,surge,strict,direct,dbac
+1,steady,permissive,direct,adcb
+1,steady,permissive,shared,adcb
+1,surge,off,direct,bcda
+1,surge,off,shared,bcda
+1,surge,permissive,direct,cabd
+1,surge,permissive,shared,cabd

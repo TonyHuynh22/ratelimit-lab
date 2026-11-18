@@ -1,5 +1,0 @@
-trial,client,setup,status,seconds
-baseline-01,A,direct,200,0.008940
-baseline-01,B,direct,200,0.007823
-baseline-01,A,shared,200,0.007701
-baseline-01,B,shared,200,0.008030

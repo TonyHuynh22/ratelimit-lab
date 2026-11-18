@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+spacing-pilot-20261118-202148-surge-direct-a-1,direct-a,1795033351.871687,1795033351.871821,0.134,12.269,200,success
+spacing-pilot-20261118-202148-surge-direct-a-2,direct-a,1795033354.871687,1795033354.871809,0.122,4.269,200,success
+spacing-pilot-20261118-202148-surge-direct-a-3,direct-a,1795033357.871687,1795033357.871821,0.134,3.859,200,success
+spacing-pilot-20261118-202148-surge-direct-a-4,direct-a,1795033360.871687,1795033360.871789,0.102,3.993,200,success
+spacing-pilot-20261118-202148-surge-direct-a-5,direct-a,1795033363.871687,1795033363.871828,0.141,4.539,200,success

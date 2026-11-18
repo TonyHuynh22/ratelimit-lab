@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t09-steady-off-direct-b-1,direct-b,1795035988.812995,1795035988.813132,0.136,12.017,200,success
+live-20261118-203607-t09-steady-off-direct-b-2,direct-b,1795035991.812995,1795035991.813095,0.099,4.095,200,success
+live-20261118-203607-t09-steady-off-direct-b-3,direct-b,1795035994.812995,1795035994.813087,0.091,4.090,200,success
+live-20261118-203607-t09-steady-off-direct-b-4,direct-b,1795035997.812995,1795035997.813105,0.110,3.982,200,success
+live-20261118-203607-t09-steady-off-direct-b-5,direct-b,1795036000.812995,1795036000.813086,0.091,3.713,200,success

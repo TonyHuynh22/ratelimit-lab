@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t09-steady-off-shared-c-1,shared-c,1795035971.045890,1795035971.045992,0.102,11.750,200,success
+live-20261118-203607-t09-steady-off-shared-c-2,shared-c,1795035974.045890,1795035974.046001,0.111,4.789,200,success
+live-20261118-203607-t09-steady-off-shared-c-3,shared-c,1795035977.045890,1795035977.045979,0.089,3.595,200,success
+live-20261118-203607-t09-steady-off-shared-c-4,shared-c,1795035980.045890,1795035980.045989,0.099,3.730,200,success
+live-20261118-203607-t09-steady-off-shared-c-5,shared-c,1795035983.045890,1795035983.046000,0.110,3.950,200,success

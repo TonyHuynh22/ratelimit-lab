@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+spacing-pilot-20261118-202148-steady-shared-b-1,shared-b,1795033333.345512,1795033333.345639,0.127,11.814,200,success
+spacing-pilot-20261118-202148-steady-shared-b-2,shared-b,1795033336.345512,1795033336.345609,0.097,4.103,200,success
+spacing-pilot-20261118-202148-steady-shared-b-3,shared-b,1795033339.345512,1795033339.345643,0.131,4.065,200,success
+spacing-pilot-20261118-202148-steady-shared-b-4,shared-b,1795033342.345512,1795033342.345615,0.103,3.975,200,success
+spacing-pilot-20261118-202148-steady-shared-b-5,shared-b,1795033345.345512,1795033345.345627,0.115,4.366,200,success

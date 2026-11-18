@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t05-surge-strict-direct-b-1,direct-b,1795035215.584574,1795035215.584694,0.121,11.944,200,success
+live-20261118-203607-t05-surge-strict-direct-b-2,direct-b,1795035218.584574,1795035218.584687,0.113,4.142,200,success
+live-20261118-203607-t05-surge-strict-direct-b-3,direct-b,1795035221.584574,1795035221.584699,0.125,4.098,200,success
+live-20261118-203607-t05-surge-strict-direct-b-4,direct-b,1795035224.584574,1795035224.584677,0.104,3.921,200,success
+live-20261118-203607-t05-surge-strict-direct-b-5,direct-b,1795035227.584574,1795035227.584692,0.118,3.974,200,success

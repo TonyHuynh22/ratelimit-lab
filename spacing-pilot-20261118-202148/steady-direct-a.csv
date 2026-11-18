@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+spacing-pilot-20261118-202148-steady-direct-a-1,direct-a,1795033313.321669,1795033313.321787,0.117,11.727,200,success
+spacing-pilot-20261118-202148-steady-direct-a-2,direct-a,1795033316.321669,1795033316.321801,0.132,4.699,200,success
+spacing-pilot-20261118-202148-steady-direct-a-3,direct-a,1795033319.321669,1795033319.321806,0.137,4.137,200,success
+spacing-pilot-20261118-202148-steady-direct-a-4,direct-a,1795033322.321669,1795033322.321821,0.151,4.226,200,success
+spacing-pilot-20261118-202148-steady-direct-a-5,direct-a,1795033325.321669,1795033325.321813,0.144,4.325,200,success

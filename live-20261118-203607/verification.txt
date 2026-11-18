@@ -1,0 +1,136 @@
+01 steady off        shared p95=11.870 ms, max send delay=0.198 ms, outcomes={'success': 20}
+01 steady off        direct p95=11.936 ms, max send delay=0.722 ms, outcomes={'success': 20}
+01 steady strict     direct p95=11.896 ms, max send delay=0.201 ms, outcomes={'success': 20}
+01 steady strict     shared p95=12.123 ms, max send delay=0.202 ms, outcomes={'success': 7, 'rate_limited': 13}
+01 surge  strict     shared p95=12.170 ms, max send delay=0.191 ms, outcomes={'rate_limited': 15, 'success': 5}
+01 surge  strict     direct p95=11.334 ms, max send delay=0.176 ms, outcomes={'success': 20}
+01 steady permissive direct p95=11.994 ms, max send delay=0.188 ms, outcomes={'success': 20}
+01 steady permissive shared p95=12.284 ms, max send delay=0.174 ms, outcomes={'success': 20}
+01 surge  off        direct p95=11.640 ms, max send delay=0.171 ms, outcomes={'success': 20}
+01 surge  off        shared p95=11.245 ms, max send delay=0.199 ms, outcomes={'success': 20}
+01 surge  permissive direct p95=11.995 ms, max send delay=0.164 ms, outcomes={'success': 20}
+01 surge  permissive shared p95=12.385 ms, max send delay=0.214 ms, outcomes={'rate_limited': 15, 'success': 5}
+02 surge  off        direct p95=11.729 ms, max send delay=0.245 ms, outcomes={'success': 20}
+02 surge  off        shared p95=11.975 ms, max send delay=0.326 ms, outcomes={'success': 20}
+02 steady strict     shared p95=12.012 ms, max send delay=0.181 ms, outcomes={'rate_limited': 13, 'success': 7}
+02 steady strict     direct p95=12.146 ms, max send delay=0.165 ms, outcomes={'success': 20}
+02 steady permissive shared p95=11.981 ms, max send delay=0.161 ms, outcomes={'success': 20}
+02 steady permissive direct p95=12.144 ms, max send delay=0.231 ms, outcomes={'success': 20}
+02 surge  permissive shared p95=12.167 ms, max send delay=0.142 ms, outcomes={'rate_limited': 15, 'success': 5}
+02 surge  permissive direct p95=11.749 ms, max send delay=0.193 ms, outcomes={'success': 20}
+02 steady off        shared p95=12.087 ms, max send delay=0.154 ms, outcomes={'success': 20}
+02 steady off        direct p95=12.242 ms, max send delay=0.250 ms, outcomes={'success': 20}
+02 surge  strict     shared p95=12.107 ms, max send delay=0.149 ms, outcomes={'rate_limited': 15, 'success': 5}
+02 surge  strict     direct p95=11.638 ms, max send delay=0.164 ms, outcomes={'success': 20}
+03 steady strict     direct p95=11.941 ms, max send delay=0.175 ms, outcomes={'success': 20}
+03 steady strict     shared p95=12.449 ms, max send delay=0.168 ms, outcomes={'rate_limited': 13, 'success': 7}
+03 surge  off        direct p95=11.497 ms, max send delay=0.209 ms, outcomes={'success': 20}
+03 surge  off        shared p95=11.503 ms, max send delay=0.207 ms, outcomes={'success': 20}
+03 steady off        shared p95=12.420 ms, max send delay=0.174 ms, outcomes={'success': 20}
+03 steady off        direct p95=12.141 ms, max send delay=0.484 ms, outcomes={'success': 20}
+03 surge  permissive shared p95=12.265 ms, max send delay=0.208 ms, outcomes={'rate_limited': 15, 'success': 5}
+03 surge  permissive direct p95=12.264 ms, max send delay=0.196 ms, outcomes={'success': 20}
+03 steady permissive direct p95=12.242 ms, max send delay=0.206 ms, outcomes={'success': 20}
+03 steady permissive shared p95=12.438 ms, max send delay=0.183 ms, outcomes={'success': 20}
+03 surge  strict     shared p95=11.587 ms, max send delay=0.145 ms, outcomes={'rate_limited': 15, 'success': 5}
+03 surge  strict     direct p95=11.700 ms, max send delay=0.188 ms, outcomes={'success': 20}
+04 surge  strict     shared p95=11.861 ms, max send delay=0.158 ms, outcomes={'rate_limited': 15, 'success': 5}
+04 surge  strict     direct p95=11.982 ms, max send delay=0.208 ms, outcomes={'success': 20}
+04 steady strict     shared p95=11.947 ms, max send delay=0.186 ms, outcomes={'success': 7, 'rate_limited': 13}
+04 steady strict     direct p95=12.027 ms, max send delay=0.273 ms, outcomes={'success': 20}
+04 steady off        shared p95=12.504 ms, max send delay=0.643 ms, outcomes={'success': 20}
+04 steady off        direct p95=12.352 ms, max send delay=0.275 ms, outcomes={'success': 20}
+04 surge  permissive direct p95=11.829 ms, max send delay=0.172 ms, outcomes={'success': 20}
+04 surge  permissive shared p95=11.889 ms, max send delay=0.151 ms, outcomes={'rate_limited': 15, 'success': 5}
+04 surge  off        direct p95=11.656 ms, max send delay=0.150 ms, outcomes={'success': 20}
+04 surge  off        shared p95=11.968 ms, max send delay=0.163 ms, outcomes={'success': 20}
+04 steady permissive direct p95=12.453 ms, max send delay=0.145 ms, outcomes={'success': 20}
+04 steady permissive shared p95=11.896 ms, max send delay=0.148 ms, outcomes={'success': 20}
+05 surge  permissive shared p95=12.607 ms, max send delay=0.173 ms, outcomes={'rate_limited': 15, 'success': 5}
+05 surge  permissive direct p95=11.449 ms, max send delay=0.137 ms, outcomes={'success': 20}
+05 steady permissive shared p95=12.242 ms, max send delay=0.152 ms, outcomes={'success': 20}
+05 steady permissive direct p95=11.779 ms, max send delay=0.152 ms, outcomes={'success': 20}
+05 surge  off        direct p95=12.029 ms, max send delay=0.142 ms, outcomes={'success': 20}
+05 surge  off        shared p95=11.474 ms, max send delay=0.150 ms, outcomes={'success': 20}
+05 steady off        direct p95=11.869 ms, max send delay=0.158 ms, outcomes={'success': 20}
+05 steady off        shared p95=11.922 ms, max send delay=0.139 ms, outcomes={'success': 20}
+05 surge  strict     shared p95=11.887 ms, max send delay=0.160 ms, outcomes={'rate_limited': 15, 'success': 5}
+05 surge  strict     direct p95=11.615 ms, max send delay=0.145 ms, outcomes={'success': 20}
+05 steady strict     shared p95=11.841 ms, max send delay=0.150 ms, outcomes={'rate_limited': 13, 'success': 7}
+05 steady strict     direct p95=11.865 ms, max send delay=0.160 ms, outcomes={'success': 20}
+06 steady permissive direct p95=12.251 ms, max send delay=0.145 ms, outcomes={'success': 20}
+06 steady permissive shared p95=11.814 ms, max send delay=0.138 ms, outcomes={'success': 20}
+06 steady off        shared p95=11.970 ms, max send delay=0.155 ms, outcomes={'success': 20}
+06 steady off        direct p95=11.858 ms, max send delay=0.155 ms, outcomes={'success': 20}
+06 surge  off        shared p95=11.770 ms, max send delay=0.135 ms, outcomes={'success': 20}
+06 surge  off        direct p95=11.735 ms, max send delay=0.162 ms, outcomes={'success': 20}
+06 surge  permissive direct p95=11.868 ms, max send delay=0.144 ms, outcomes={'success': 20}
+06 surge  permissive shared p95=12.590 ms, max send delay=0.145 ms, outcomes={'rate_limited': 15, 'success': 5}
+06 steady strict     direct p95=11.735 ms, max send delay=0.143 ms, outcomes={'success': 20}
+06 steady strict     shared p95=12.239 ms, max send delay=0.153 ms, outcomes={'rate_limited': 13, 'success': 7}
+06 surge  strict     direct p95=11.607 ms, max send delay=0.155 ms, outcomes={'success': 20}
+06 surge  strict     shared p95=12.090 ms, max send delay=0.132 ms, outcomes={'rate_limited': 15, 'success': 5}
+07 surge  strict     shared p95=12.136 ms, max send delay=0.160 ms, outcomes={'rate_limited': 15, 'success': 5}
+07 surge  strict     direct p95=11.815 ms, max send delay=0.236 ms, outcomes={'success': 20}
+07 steady off        direct p95=12.102 ms, max send delay=0.167 ms, outcomes={'success': 20}
+07 steady off        shared p95=11.595 ms, max send delay=0.140 ms, outcomes={'success': 20}
+07 steady permissive direct p95=11.743 ms, max send delay=0.140 ms, outcomes={'success': 20}
+07 steady permissive shared p95=12.306 ms, max send delay=0.208 ms, outcomes={'success': 20}
+07 surge  off        shared p95=11.745 ms, max send delay=0.146 ms, outcomes={'success': 20}
+07 surge  off        direct p95=11.714 ms, max send delay=0.135 ms, outcomes={'success': 20}
+07 steady strict     shared p95=12.129 ms, max send delay=0.171 ms, outcomes={'rate_limited': 13, 'success': 7}
+07 steady strict     direct p95=11.766 ms, max send delay=0.152 ms, outcomes={'success': 20}
+07 surge  permissive direct p95=12.069 ms, max send delay=0.141 ms, outcomes={'success': 20}
+07 surge  permissive shared p95=12.152 ms, max send delay=0.175 ms, outcomes={'success': 5, 'rate_limited': 15}
+08 steady strict     direct p95=11.647 ms, max send delay=0.185 ms, outcomes={'success': 20}
+08 steady strict     shared p95=11.964 ms, max send delay=0.155 ms, outcomes={'success': 7, 'rate_limited': 13}
+08 steady permissive direct p95=12.054 ms, max send delay=0.182 ms, outcomes={'success': 20}
+08 steady permissive shared p95=11.771 ms, max send delay=0.144 ms, outcomes={'success': 20}
+08 steady off        shared p95=11.799 ms, max send delay=0.190 ms, outcomes={'success': 20}
+08 steady off        direct p95=11.832 ms, max send delay=0.137 ms, outcomes={'success': 20}
+08 surge  off        direct p95=11.824 ms, max send delay=0.195 ms, outcomes={'success': 20}
+08 surge  off        shared p95=11.713 ms, max send delay=1.146 ms, outcomes={'success': 20}
+08 surge  permissive shared p95=12.294 ms, max send delay=0.154 ms, outcomes={'rate_limited': 15, 'success': 5}
+08 surge  permissive direct p95=11.565 ms, max send delay=0.144 ms, outcomes={'success': 20}
+08 surge  strict     shared p95=11.847 ms, max send delay=0.136 ms, outcomes={'rate_limited': 15, 'success': 5}
+08 surge  strict     direct p95=11.708 ms, max send delay=0.130 ms, outcomes={'success': 20}
+09 steady permissive direct p95=12.108 ms, max send delay=0.182 ms, outcomes={'success': 20}
+09 steady permissive shared p95=12.236 ms, max send delay=0.150 ms, outcomes={'success': 20}
+09 steady off        shared p95=11.750 ms, max send delay=0.135 ms, outcomes={'success': 20}
+09 steady off        direct p95=11.860 ms, max send delay=0.136 ms, outcomes={'success': 20}
+09 surge  permissive shared p95=12.390 ms, max send delay=0.139 ms, outcomes={'rate_limited': 15, 'success': 5}
+09 surge  permissive direct p95=11.820 ms, max send delay=0.137 ms, outcomes={'success': 20}
+09 steady strict     shared p95=12.126 ms, max send delay=0.141 ms, outcomes={'rate_limited': 13, 'success': 7}
+09 steady strict     direct p95=12.088 ms, max send delay=0.174 ms, outcomes={'success': 20}
+09 surge  off        direct p95=11.710 ms, max send delay=0.160 ms, outcomes={'success': 20}
+09 surge  off        shared p95=11.957 ms, max send delay=0.159 ms, outcomes={'success': 20}
+09 surge  strict     shared p95=11.888 ms, max send delay=0.139 ms, outcomes={'rate_limited': 15, 'success': 5}
+09 surge  strict     direct p95=11.744 ms, max send delay=0.150 ms, outcomes={'success': 20}
+10 steady strict     shared p95=12.232 ms, max send delay=0.133 ms, outcomes={'rate_limited': 13, 'success': 7}
+10 steady strict     direct p95=12.242 ms, max send delay=0.152 ms, outcomes={'success': 20}
+10 surge  off        direct p95=11.607 ms, max send delay=0.157 ms, outcomes={'success': 20}
+10 surge  off        shared p95=11.401 ms, max send delay=0.154 ms, outcomes={'success': 20}
+10 surge  permissive direct p95=11.698 ms, max send delay=0.157 ms, outcomes={'success': 20}
+10 surge  permissive shared p95=12.474 ms, max send delay=0.151 ms, outcomes={'rate_limited': 15, 'success': 5}
+10 surge  strict     direct p95=11.513 ms, max send delay=0.156 ms, outcomes={'success': 20}
+10 surge  strict     shared p95=11.953 ms, max send delay=0.136 ms, outcomes={'rate_limited': 15, 'success': 5}
+10 steady off        direct p95=11.898 ms, max send delay=0.139 ms, outcomes={'success': 20}
+10 steady off        shared p95=12.062 ms, max send delay=0.145 ms, outcomes={'success': 20}
+10 steady permissive shared p95=12.031 ms, max send delay=0.149 ms, outcomes={'success': 20}
+10 steady permissive direct p95=11.849 ms, max send delay=0.137 ms, outcomes={'success': 20}
+
+Verified 2400 unique request records.
+steady off direct successes per trial: 20–20 of 20
+steady off shared successes per trial: 20–20 of 20
+steady permissive direct successes per trial: 20–20 of 20
+steady permissive shared successes per trial: 20–20 of 20
+steady strict direct successes per trial: 20–20 of 20
+steady strict shared successes per trial: 7–7 of 20
+surge off direct successes per trial: 20–20 of 20
+surge off shared successes per trial: 20–20 of 20
+surge permissive direct successes per trial: 20–20 of 20
+surge permissive shared successes per trial: 5–5 of 20
+surge strict direct successes per trial: 20–20 of 20
+surge strict shared successes per trial: 5–5 of 20
+
+Checks passed.

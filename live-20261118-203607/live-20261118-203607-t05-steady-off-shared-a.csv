@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t05-steady-off-shared-a-1,shared-a,1795035179.714442,1795035179.714572,0.131,11.750,200,success
+live-20261118-203607-t05-steady-off-shared-a-2,shared-a,1795035182.714442,1795035182.714567,0.126,4.226,200,success
+live-20261118-203607-t05-steady-off-shared-a-3,shared-a,1795035185.714442,1795035185.714580,0.139,4.437,200,success
+live-20261118-203607-t05-steady-off-shared-a-4,shared-a,1795035188.714442,1795035188.714557,0.115,4.677,200,success
+live-20261118-203607-t05-steady-off-shared-a-5,shared-a,1795035191.714442,1795035191.714531,0.090,4.051,200,success

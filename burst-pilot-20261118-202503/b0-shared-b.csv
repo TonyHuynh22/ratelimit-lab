@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+burst-pilot-20261118-202503-b0-shared-b-1,shared-b,1795033508.449551,1795033508.449656,0.105,8.711,429,rate_limited
+burst-pilot-20261118-202503-b0-shared-b-2,shared-b,1795033511.449551,1795033511.449656,0.104,0.890,429,rate_limited
+burst-pilot-20261118-202503-b0-shared-b-3,shared-b,1795033514.449551,1795033514.449648,0.097,0.710,429,rate_limited
+burst-pilot-20261118-202503-b0-shared-b-4,shared-b,1795033517.449551,1795033517.449672,0.120,0.967,429,rate_limited
+burst-pilot-20261118-202503-b0-shared-b-5,shared-b,1795033520.449551,1795033520.449647,0.096,0.624,429,rate_limited

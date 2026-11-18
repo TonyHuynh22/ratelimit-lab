@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t01-surge-strict-shared-b-1,shared-b,1795034250.574749,1795034250.574878,0.129,8.701,429,rate_limited
+live-20261118-203607-t01-surge-strict-shared-b-2,shared-b,1795034253.574749,1795034253.574889,0.140,0.783,429,rate_limited
+live-20261118-203607-t01-surge-strict-shared-b-3,shared-b,1795034256.574749,1795034256.574882,0.134,0.560,429,rate_limited
+live-20261118-203607-t01-surge-strict-shared-b-4,shared-b,1795034259.574749,1795034259.574869,0.120,0.798,429,rate_limited
+live-20261118-203607-t01-surge-strict-shared-b-5,shared-b,1795034262.574749,1795034262.574865,0.116,0.588,429,rate_limited

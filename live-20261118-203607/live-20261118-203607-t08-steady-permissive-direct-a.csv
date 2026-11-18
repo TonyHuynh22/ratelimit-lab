@@ -1,0 +1,6 @@
+request_id,client,scheduled_at,sent_at,delay_ms,latency_ms,status,outcome
+live-20261118-203607-t08-steady-permissive-direct-a-1,direct-a,1795035750.577116,1795035750.577248,0.133,12.054,200,success
+live-20261118-203607-t08-steady-permissive-direct-a-2,direct-a,1795035753.577116,1795035753.577227,0.111,3.821,200,success
+live-20261118-203607-t08-steady-permissive-direct-a-3,direct-a,1795035756.577116,1795035756.577229,0.114,3.895,200,success
+live-20261118-203607-t08-steady-permissive-direct-a-4,direct-a,1795035759.577116,1795035759.577235,0.119,4.037,200,success
+live-20261118-203607-t08-steady-permissive-direct-a-5,direct-a,1795035762.577116,1795035762.577237,0.121,4.178,200,success
