@@ -51,3 +51,10 @@ python3 run_live_trials.py 1
 ```
 
 Use `10` for the full run. Each run creates a new results directory.
+
+## k6 baseline and capacity simulation
+
+- `run_k6_baseline.py` verifies five live requests against the app log.
+- `replay_capacity.py` models queueing with synthetic mixed traffic.
+- `mixed-capacity-results.csv` records simulated outcomes under
+  three assumed service times.

@@ -17,3 +17,17 @@
 - The offline mixed-traffic model uses one measured schedule and
   synthetic background events. It estimates admissions under a
   simplified rule. The live results cover legitimate traffic.
+
+## 2026-11-18 k6 and offline capacity checks
+
+- The live k6 connectivity baseline used one virtual user and five
+  requests. All five returned HTTP 200 with the fixed-work marker
+  and matched entries in the backend log.
+- The offline replay used ten measured legitimate surge schedules.
+  The capacity model added one worker, room for four requests total,
+  and hypothetical service times of 50, 200, and 400 ms.
+- The checker verified 270 simulated trial-condition rows. Each
+  event was counted as limited, dropped at the modeled queue,
+  or completed.
+- Live measurements cover legitimate traffic. Attacker admissions,
+  queue drops, and overload latency are simulation results.
