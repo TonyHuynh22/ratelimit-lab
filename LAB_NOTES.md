@@ -31,3 +31,9 @@
 
 - Saved four requests to pilot-01.csv with trial ID, client, setup, status, and elapsed time.
 - At one request per minute per IP, direct clients succeeded 2/2 times and proxy-shared clients succeeded 1/2 times.
+
+## 2026-11-18 — Baseline pilot
+
+- Ran the same four requests with rate limiting off.
+- Both direct clients and both clients using the proxy returned HTTP 200.
+- Saved the results in pilot-baseline-01.csv and the configuration in web-baseline.conf.
