@@ -21,3 +21,8 @@
 - Proxied clients shared one IP. Client A received 200 and client B received 429.
 - This was one setup check using four requests. Final trials will use repeated, matched schedules.
 
+## 2026-11-18 — Docker Compose pilot
+
+- Started the web server, proxy, and both clients with Docker Compose.
+- Direct requests used separate IPs and both returned HTTP 200.
+- Proxied requests shared one IP. The first returned 200 and the second returned 429.
