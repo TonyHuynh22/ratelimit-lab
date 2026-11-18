@@ -14,11 +14,10 @@
 - All four requests returned HTTP 200 with rate limiting off.
 - This pilot used an NGINX proxy. The final proposal describes a NAT gateway.
 
-## 2026-11-18 — Source IP pilot
+## 2026-11-18 — Rate-limit pilot
 
-- Direct requests reached NGINX from 172.18.0.3 and 172.18.0.4.
-- Requests through the proxy both reached NGINX from 172.18.0.5.
-- All four requests returned HTTP 200 with rate limiting off.
-- This pilot used an NGINX proxy. The final proposal describes a NAT gateway.
-
+- Used a temporary limit of one request per minute per source IP.
+- Direct clients used separate IPs and both received HTTP 200.
+- Proxied clients shared one IP. Client A received 200 and client B received 429.
+- This was one setup check using four requests. Final trials will use repeated, matched schedules.
 
