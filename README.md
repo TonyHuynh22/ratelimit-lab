@@ -1,24 +1,26 @@
-# NAT and Per IP Rate Limiting Study
+# Shared-IP Rate Limiting Lab
 
-This lab tests how NGINX rate limiting affects legitimate traffic
-from four clients with separate IPs or one shared NAT address.
+This project looks at what happens when a website limits requests from each IP
+address to stop attacks. People at home, school, or a company often share one
+public IP address, so if one person (or an attacker) sends too many requests,
+everyone else sharing that IP can get blocked too.
 
-## Experiment
+(Think of a game server getting flooded on launch day — the fix for that can
+accidentally lock out innocent players who share an IP with the attacker.)
 
-Each client sent five requests, one every three seconds. The steady
-workload spread the four clients evenly across each cycle. The surge
-workload started them 50 ms apart. NGINX forwarded admitted requests
-to a Python app that performed a fixed amount of hashing work.
+## What I built
 
-The main run used ten repetitions across 12 conditions. It compared
-limiting off, strict at 30 requests/minute/IP, and permissive at 120
-requests/minute/IP. Both enabled limits used zero burst allowance.
-The runner shuffled the order with seed 6730 and matched the client
-schedule within each direct and shared pair.
+I built a lab on my PC using Docker, with NGINX in front of a web app to limit
+requests by IP address. I gave some test users their own IP and had others share
+one through a NAT gateway, like devices behind a home router. I used Python to
+send normal requests and k6 to simulate a flood, so I could see which users
+could still reach the website.
 
-## Results
+## What I found
 
-| Workload | Limiter | Direct successes | Shared NAT successes |
+**Shared-IP users lose requests under a strict limit even with no attack:**
+
+| Workload | Limiter | Own-IP users | Shared-IP users |
 |---|---|---:|---:|
 | Steady | Off | 200/200 | 200/200 |
 | Steady | Strict | 200/200 | 70/200 |
@@ -27,39 +29,75 @@ schedule within each direct and shared pair.
 | Surge | Strict | 200/200 | 50/200 |
 | Surge | Permissive | 200/200 | 50/200 |
 
-## Files and verification
+**Live flood demo — what happened to a regular user during an attack:**
+- With the limiter **off**, all 10 of my regular requests timed out during the flood.
+- With the **strict** limiter on, all 6 went through when the attacker had its own IP.
+- Once the attacker and the regular user **shared an IP**, all 6 got a "Too Many
+  Requests" (429) error.
 
-- `live-20261118-203607/` contains the main dataset and verification report.
-- `live-20261118-202915/` contains the one-repetition rehearsal.
-- `burst-pilot-20261118-202503/` contains the live burst calibration.
-- `mixed-model-pilot.csv` contains offline admission estimates.
-- `LAB_NOTES.md` records the NAT study decisions and limitations.
-- `docs/PROXY_PILOT_NOTES.md` preserves the initial proxy pilot notes.
+Basically, the regular user got blocked just for sharing the same IP. Note the two
+failures have different causes: with the limiter off the server was overwhelmed
+(timeouts); with a shared IP the limiter itself did the blocking (429s). Same
+outcome, different cause.
 
-Verify the main data from the repository root:
+## What's measured vs modeled
+
+My 10-run experiment measured real requests in my lab during normal traffic and
+short surges. The flood demo was also live, but it was a quick test I ran by hand.
+The offline simulation used timings from the live experiment and added simulated
+attack traffic to estimate what might happen — those estimates came from the model.
+
+## How to run it
 
 ```sh
-python3 check_live_trials.py live-20261118-203607 10
-```
-
-To reproduce the live study, run the following from a machine where
-these lab subnets are free:
-
-```sh
+# 1. Start the lab
 docker compose -f compose.yaml -f compose.clients.yaml up -d --build
-python3 run_live_trials.py 1
+
+# 2. Run the live experiment (10 repetitions)
+python3 run_live_trials.py 10
+
+# 3. Verify the results (use the new live-<timestamp> folder it created)
+python3 check_live_trials.py live-<timestamp> 10
 ```
 
-Use `10` for the full run. Each run creates a new results directory.
+## What's in here
 
-## k6 baseline and capacity simulation
+**The lab setup**
+- `compose.yaml`, `compose.clients.yaml` — all containers and the two networks
+- `Gateway.Dockerfile`, `nat-gateway.sh` — the NAT gateway (shared-IP setup)
+- `web.conf` — the NGINX rate-limit config currently loaded
+- `app.py` — the test web app (fixed CPU work per request)
 
-- `run_k6_baseline.py` verifies five live requests against the app log.
-- `replay_mixed_window.py` replays ten measured surge schedules with
-  synthetic attacker events. `mixed-traffic-window.csv` contains the
-  simulated admission results.
-- `live-summary.csv` summarizes success, errors, and successful-request
-  p95 latency for the 12 live conditions.
-- `replay_capacity.py` models queueing with synthetic mixed traffic.
-- `mixed-capacity-results.csv` records simulated outcomes under
-  three assumed service times.
+**Traffic**
+- `steady_client.py` — a legit user (sends requests, records each outcome)
+- `flood.js` — the k6 attacker (flood)
+
+**Running the experiment**
+- `run_live_trials.py` — runs every condition × repetition
+- `check_live_trials.py` — verifies a run against the backend log
+- `summarize_live.py` — prints the summary table
+- `run_k6_baseline.py` — quick k6 connectivity check
+
+**Results**
+- `live-20261118-203607/` — main 10-repetition dataset
+- `live-20261118-202915/` — one-rep rehearsal
+- `live-summary.csv` — summary of the main results
+- `results/` — k6 flood CPU-cap calibration
+
+**Offline simulation**
+- `mixed_model.py`, `replay_mixed_window.py`, `replay_capacity.py` — the model
+- `mixed-*.csv` — model outputs
+
+**Other**
+- `pilots/` — early calibration pilots (burst, spacing, warm-up)
+- `docs/` — notes from the earlier proxy-based pilot
+- `LAB_NOTES.md` — my day-by-day lab journal
+
+## Limitations
+
+I ran everything on one PC with only a few users, so the lab couldn't capture the
+network delays or the number of people sharing an IP at a real school, company, or
+phone carrier. My repeated runs used the same traffic patterns and gave very
+consistent results. The live flood demo was small, and the rest of the flood
+analysis came from a simulation. So I can show how regular users got blocked in my
+setup, but I can't say how often that would happen in the real world.
