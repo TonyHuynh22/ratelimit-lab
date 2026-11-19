@@ -1,7 +1,7 @@
 import csv
 from pathlib import Path
 
-pilot = Path("spacing-pilot-20261118-202148")
+pilot = Path("pilots/spacing-pilot-20261118-202148")
 legitimate = []
 
 # Use one measured schedule for both modeled IP arrangements.
