@@ -1,5 +1,8 @@
 # Shared-IP Rate Limiting Lab
-
+> **Key finding:** Users who share one IP (office, school, or home NAT) lose up
+> to 65% of their requests under a strict rate limit, while users with their own
+> IP are never affected. The limiter can't tell an attacker from an innocent user
+> sharing the same IP.
 This project looks at what happens when a website limits requests from each IP
 address to stop attacks. People at home, school, or a company often share one
 public IP address, so if one person (or an attacker) sends too many requests,
@@ -17,6 +20,8 @@ send normal requests and k6 to simulate a flood, so I could see which users
 could still reach the website.
 
 ## What I found
+
+![Success rate: own-IP vs shared-IP users](success_chart.png)
 
 **Shared-IP users lose requests under a strict limit even with no attack:**
 
