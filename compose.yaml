@@ -12,6 +12,7 @@ x-shared-client: &shared-client
 services:
   app:
     image: python:3-alpine
+    cpus: 0.5
     command: ["python", "-u", "/lab/app.py"]
     volumes:
       - "./app.py:/lab/app.py:ro"

@@ -32,3 +32,11 @@
   or completed.
 - Live measurements cover legitimate traffic. Attacker admissions,
   queue drops, and overload latency are simulation results.
+
+## 2026-11-19 CPU cap calibration (flood 500/s, limiter off, attacker own IP)
+- Uncapped: 0% failed, p95 3.7ms (app absorbs flood easily -> cap needed).
+- 0.5 CPU: 92.4% failed, p95 2s
+- 0.25 CPU: 96.6% failed
+- 0.1 CPU: 95.3% failed
+- Failure saturated ~92-97% across caps; overload not sensitive to exact value.
+- Locked 0.5 CPU for the experiment.
