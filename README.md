@@ -52,18 +52,48 @@ short surges. The flood demo was also live, but it was a quick test I ran by han
 The offline simulation used timings from the live experiment and added simulated
 attack traffic to estimate what might happen — those estimates came from the model.
 
+## Prerequisites
+
+You need these installed before running anything:
+
+- **Docker** and **Docker Compose** — runs the whole lab (NGINX, the web app, the
+  NAT gateway, and the clients).
+- **Python 3** — runs the experiment scripts and builds the chart. Install the one
+  Python dependency with `pip install -r requirements.txt` (matplotlib, used by
+  `make_chart.py`).
+- **k6** — only needed for the live flood demo (`run_k6_baseline.py` / `flood.js`).
+
+I developed this on Windows, but because everything runs in Docker it should work
+the same on macOS or Linux.
+
 ## How to run it
 
 ```sh
-# 1. Start the lab
+# 1. Install the Python dependency (used to build the chart)
+pip install -r requirements.txt
+
+# 2. Start the lab
 docker compose -f compose.yaml -f compose.clients.yaml up -d --build
 
-# 2. Run the live experiment (10 repetitions)
+# 3. Run the live experiment (10 repetitions).
+#    This creates a new results folder named live-<timestamp>/
 python3 run_live_trials.py 10
 
-# 3. Verify the results (use the new live-<timestamp> folder it created)
+# 4. Verify the run against the backend log
 python3 check_live_trials.py live-<timestamp> 10
+
+# 5. Summarize the results into live-summary.csv
+#    NOTE: summarize_live.py currently points at my original run folder
+#    (live-20261118-203607). Change that folder name near the top of the
+#    script to your own live-<timestamp> folder before running this step.
+python3 summarize_live.py > live-summary.csv
+
+# 6. Build the success chart (success_chart.png) from live-summary.csv
+python3 make_chart.py
 ```
+
+To reproduce my exact numbers without re-running, the original dataset is already in
+`live-20261118-203607/` and its summary is in `live-summary.csv`.
 
 ## What's in here
 
